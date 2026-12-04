@@ -23,10 +23,10 @@ This module introduces networking fundamentals, network components, topologies, 
 
 | Activity | Focus |
 | --- | --- |
-| [1.0.5 - Logical and Physical Mode Exploration](Labs/Logical%20and%20Physical%20Mode%20Exploration.md) | Device installation, cabling, and basic management |
-| [1.5.5 - Network Representation](Labs/Network%20Representation.md) | Network components and topology analysis |
-| [Two LANs and WAN Challenge](Labs/Two%20LANs%20and%20WAN%20Challenge.md) | Building a basic network topology |
-| [1.9.3 - IT and Networking Job Opportunities](Labs/IT%20and%20Networking%20Job%20Opportunities.md) | Networking and cybersecurity career research |
+| [1.0.5 - Logical and Physical Mode Exploration](Labs/1.0.5%20-%20Logical%20and%20Physical%20Mode%20Exploration.md) | Device installation, cabling, and basic management |
+| [1.5.5 - Network Representation](Labs/1.5.5%20-%20Network%20Representation.md) | Network components and topology analysis |
+| [Two LANs and WAN Challenge](Labs/1.5.5%20-%20Two%20LANs%20and%20WAN%20Challenge.md) | Building a basic network topology |
+| [1.9.3 - IT and Networking Job Opportunities](Labs/1.9.3%20-%20IT%20and%20Networking%20Job%20Opportunities.md) | Networking and cybersecurity career research |
 
 ## Navigation
 
