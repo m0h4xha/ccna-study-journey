@@ -22,6 +22,8 @@ This course introduces the architecture, components, and operation of computer n
 
 Module documentation will be added as study summaries are reviewed and published.
 
+- [Module 1 - Networking Today](Module%201%20-%20Networking%20Today/README.md)
+
 ## Practical Focus
 
 - Basic network device configuration
