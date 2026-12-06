@@ -24,6 +24,7 @@ This course introduces the architecture, components, and operation of computer n
 
 - [Module 1 - Networking Today](Module%201%20-%20Networking%20Today/README.md)
 - [Module 2 - Basic Switch and End Device Configuration](Module%202%20-%20Basic%20Switch%20and%20End%20Device%20Configuration/README.md)
+- [Module 3 - Protocols and Models](Module%203%20-%20Protocols%20and%20Models/README.md)
 
 ## Practical Focus
 
