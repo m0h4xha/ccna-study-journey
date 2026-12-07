@@ -27,6 +27,7 @@ This course introduces the architecture, components, and operation of computer n
 - [Module 3 - Protocols and Models](Module%203%20-%20Protocols%20and%20Models/README.md)
 - [Module 4 - Physical Layer](Module%204%20-%20Physical%20Layer/README.md)
 - [Module 5 - Number Systems](Module%205%20-%20Number%20Systems/README.md)
+- [Module 6 - Data Link Layer](Module%206%20-%20Data%20Link%20Layer/README.md)
 
 ## Practical Focus
 
