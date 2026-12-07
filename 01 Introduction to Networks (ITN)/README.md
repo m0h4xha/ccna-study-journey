@@ -28,6 +28,7 @@ This course introduces the architecture, components, and operation of computer n
 - [Module 4 - Physical Layer](Module%204%20-%20Physical%20Layer/README.md)
 - [Module 5 - Number Systems](Module%205%20-%20Number%20Systems/README.md)
 - [Module 6 - Data Link Layer](Module%206%20-%20Data%20Link%20Layer/README.md)
+- [Module 7 - Ethernet Switching](Module%207%20-%20Ethernet%20Switching/README.md)
 
 ## Practical Focus
 
