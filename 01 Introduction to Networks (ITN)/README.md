@@ -26,6 +26,7 @@ This course introduces the architecture, components, and operation of computer n
 - [Module 2 - Basic Switch and End Device Configuration](Module%202%20-%20Basic%20Switch%20and%20End%20Device%20Configuration/README.md)
 - [Module 3 - Protocols and Models](Module%203%20-%20Protocols%20and%20Models/README.md)
 - [Module 4 - Physical Layer](Module%204%20-%20Physical%20Layer/README.md)
+- [Module 5 - Number Systems](Module%205%20-%20Number%20Systems/README.md)
 
 ## Practical Focus
 
